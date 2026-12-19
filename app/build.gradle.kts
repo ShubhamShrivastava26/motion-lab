@@ -6,7 +6,12 @@ plugins {
 
 android {
     namespace = "io.github.shubhamshrivastava26.motionlab"
-    compileSdk = 37
+    compileSdk {
+        // Compose 1.13 needs the Android 17 QPR1 SDK (API 37.1) at compile time.
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "io.github.shubhamshrivastava26.motionlab"
