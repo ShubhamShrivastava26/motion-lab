@@ -1,6 +1,5 @@
 package io.github.shubhamshrivastava26.motionlab.ui.presets
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -16,7 +15,6 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
-import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
@@ -163,10 +161,10 @@ private fun SectionHeader(text: String) {
 @Composable
 private fun PresetRow(preset: Preset, onOpen: () -> Unit, onDelete: (() -> Unit)?, modifier: Modifier = Modifier) {
     ListItem(
-        modifier = modifier.clickable(onClickLabel = stringResource(R.string.action_open_in_lab), onClick = onOpen),
-        headlineContent = { Text(preset.name) },
-        supportingContent = { Text(preset.note.ifBlank { summary(preset.spec) }, maxLines = 2) },
+        onClick = onOpen,
+        modifier = modifier,
         overlineContent = { Text(summary(preset.spec)) },
+        supportingContent = { Text(preset.note.ifBlank { summary(preset.spec) }, maxLines = 2) },
         leadingContent = { CurveThumbnail(preset.spec) },
         trailingContent = if (onDelete != null) {
             {
@@ -177,8 +175,9 @@ private fun PresetRow(preset: Preset, onOpen: () -> Unit, onDelete: (() -> Unit)
         } else {
             null
         },
-        colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surface),
-    )
+    ) {
+        Text(preset.name)
+    }
 }
 
 private fun summary(spec: MotionSpec): String = when (spec) {

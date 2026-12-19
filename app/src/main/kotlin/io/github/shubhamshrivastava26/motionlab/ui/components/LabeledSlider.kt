@@ -7,8 +7,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.semantics
@@ -40,11 +42,12 @@ fun LabeledSlider(
             )
             Text(valueText, style = CodeTextStyle, color = MaterialTheme.colorScheme.primary)
         }
+        val state = remember(valueRange) { SliderState(value, 0, valueRange) }
+        state.value = value
         Slider(
-            value = value,
+            state = state,
             onValueChange = onValueChange,
             onValueChangeFinished = onValueChangeFinished,
-            valueRange = valueRange,
             modifier = Modifier
                 .fillMaxWidth()
                 .semantics { stateDescription = "$valueText, $description" },

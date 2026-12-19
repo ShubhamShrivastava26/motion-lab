@@ -20,7 +20,6 @@
     <string name="action_swap">Swap sides</string>
     <string name="action_delete">Delete</string>
     <string name="action_undo">Undo</string>
-    <string name="action_open_in_lab">Open in Lab</string>
 
     <string name="label_damping">Damping ratio</string>
     <string name="label_stiffness">Stiffness</string>

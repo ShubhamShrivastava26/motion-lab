@@ -24,7 +24,8 @@ class LabViewModelTest {
 
     private val workbench = Workbench()
     private val presets = FakePresetRepository()
-    private val viewModel = LabViewModel(workbench, presets)
+    // Built lazily so viewModelScope is created after the rule has swapped in the test Main dispatcher.
+    private val viewModel by lazy { LabViewModel(workbench, presets) }
 
     @Test
     fun slidersUpdateTheSharedWorkbenchWithTidyValues() = runTest {
