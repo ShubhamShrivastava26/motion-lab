@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motion Lab</string>
+
+    <string name="tab_lab">Lab</string>
+    <string name="tab_compare">Compare</string>
+    <string name="tab_presets">Presets</string>
+
+    <string name="mode_spring">Spring</string>
+    <string name="mode_tween">Tween</string>
+
+    <string name="action_replay">Play again</string>
+    <string name="action_loop">Loop</string>
+    <string name="action_save">Save as preset</string>
+    <string name="action_export">Export Compose code</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_share">Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_swap">Swap sides</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_open_in_lab">Open in Lab</string>
+
+    <string name="label_damping">Damping ratio</string>
+    <string name="label_stiffness">Stiffness</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_delay">Delay</string>
+    <string name="label_easing">Easing curve</string>
+    <string name="label_starters">Starters</string>
+    <string name="label_component">Preview on</string>
+
+    <string name="save_title">Save preset</string>
+    <string name="save_name_label">Name</string>
+    <string name="saved_message">Saved “%1$s”</string>
+    <string name="deleted_message">Deleted “%1$s”</string>
+    <string name="loaded_message">“%1$s” is now in the Lab</string>
+
+    <string name="export_title">Compose code</string>
+    <string name="share_chooser">Share Compose code</string>
+
+    <string name="presets_saved">Your presets</string>
+    <string name="presets_starters">Starters</string>
+    <string name="presets_empty">Presets you save in the Lab show up here.</string>
+    <string name="filter_all">All</string>
+
+    <string name="compare_left">A</string>
+    <string name="compare_right">B</string>
+    <string name="compare_hint">Both sides start on the same frame, so you can see which one feels right.</string>
+
+    <string name="metric_settles">Settles in %1$d ms</string>
+    <string name="metric_runs">Runs %1$d ms</string>
+    <string name="metric_overshoot">Overshoot %1$d%%</string>
+    <string name="metric_bounces">%1$d swings</string>
+
+    <string name="animations_off">Animations are turned off in system settings, so previews jump straight to the end.</string>
+    <string name="curve_description">Easing curve with handles at %1$s, %2$s and %3$s, %4$s. Drag a handle to change it.</string>
+    <string name="graph_description">Graph of the animation over %1$d milliseconds</string>
+</resources>
